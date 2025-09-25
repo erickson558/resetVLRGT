@@ -1,0 +1,37 @@
+[2025-09-18 11:05:50.453] Inicio del envío
+País: Guatemala
+Endpoint: http://172.20.190.94:8080/CAI3G1.2/services/CAI3G1.2/async
+Usuario: EmaCmdGT
+Delay: 1000 ms
+
+[2025-09-18 11:05:50.454] [0] XML generado:
+<?xml version="1.0" encoding="UTF-8"?><S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/">  <S:Header>    <wsse:Security xmlns:wsse="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd">      <wsse:UsernameToken>        <wsse:Username>EmaCmdGT</wsse:Username>        <wsse:Password>EmaCmdGT@1</wsse:Password>      </wsse:UsernameToken>    </wsse:Security>    <Context xmlns="http://schemas.ericsson.com/cai3g1.2/">50259177643</Context>  </S:Header>  <S:Body>    <ns2:Set xmlns:ns2="http://schemas.ericsson.com/cai3g1.2/" xmlns:ns3="http://schemas.ericsson.com/ma/CA/AMXCAPreDualCoreXT/" xmlns:ns4="http://schemas.ericsson.com/async/" xmlns:ns5="http://www.w3.org/2005/08/addressing">      <ns2:MOType>PrepaidMobile@http://schemas.ericsson.com/ma/CA/AMXCAPreDualCoreXT/</ns2:MOType>      <ns2:MOId>        <ns3:msisdn>50259177643</ns3:msisdn>      </ns2:MOId>      <ns2:MOAttributes>        <ns3:SetPrepaidMobile msisdn="50259177643">          <ns3:OperationID>RESETVLR</ns3:OperationID>          <ns3:msisdn>50259177643</ns3:msisdn>        </ns3:SetPrepaidMobile>      </ns2:MOAttributes>    </ns2:Set>  </S:Body></S:Envelope>
+
+[2025-09-18 11:05:50.635] [0] Envío exitoso - Duración: 0.18s
+
+----------------------------------------
+
+[2025-09-18 11:05:51.636] [1] XML generado:
+<?xml version="1.0" encoding="UTF-8"?><S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/">  <S:Header>    <wsse:Security xmlns:wsse="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd">      <wsse:UsernameToken>        <wsse:Username>EmaCmdGT</wsse:Username>        <wsse:Password>EmaCmdGT@1</wsse:Password>      </wsse:UsernameToken>    </wsse:Security>    <Context xmlns="http://schemas.ericsson.com/cai3g1.2/">50259177654</Context>  </S:Header>  <S:Body>    <ns2:Set xmlns:ns2="http://schemas.ericsson.com/cai3g1.2/" xmlns:ns3="http://schemas.ericsson.com/ma/CA/AMXCAPreDualCoreXT/" xmlns:ns4="http://schemas.ericsson.com/async/" xmlns:ns5="http://www.w3.org/2005/08/addressing">      <ns2:MOType>PrepaidMobile@http://schemas.ericsson.com/ma/CA/AMXCAPreDualCoreXT/</ns2:MOType>      <ns2:MOId>        <ns3:msisdn>50259177654</ns3:msisdn>      </ns2:MOId>      <ns2:MOAttributes>        <ns3:SetPrepaidMobile msisdn="50259177654">          <ns3:OperationID>RESETVLR</ns3:OperationID>          <ns3:msisdn>50259177654</ns3:msisdn>        </ns3:SetPrepaidMobile>      </ns2:MOAttributes>    </ns2:Set>  </S:Body></S:Envelope>
+
+[2025-09-18 11:05:51.661] [1] Envío exitoso - Duración: 0.02s
+
+----------------------------------------
+
+[2025-09-18 11:05:52.661] [2] XML generado:
+<?xml version="1.0" encoding="UTF-8"?><S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/">  <S:Header>    <wsse:Security xmlns:wsse="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd">      <wsse:UsernameToken>        <wsse:Username>EmaCmdGT</wsse:Username>        <wsse:Password>EmaCmdGT@1</wsse:Password>      </wsse:UsernameToken>    </wsse:Security>    <Context xmlns="http://schemas.ericsson.com/cai3g1.2/">50259177667</Context>  </S:Header>  <S:Body>    <ns2:Set xmlns:ns2="http://schemas.ericsson.com/cai3g1.2/" xmlns:ns3="http://schemas.ericsson.com/ma/CA/AMXCAPreDualCoreXT/" xmlns:ns4="http://schemas.ericsson.com/async/" xmlns:ns5="http://www.w3.org/2005/08/addressing">      <ns2:MOType>PrepaidMobile@http://schemas.ericsson.com/ma/CA/AMXCAPreDualCoreXT/</ns2:MOType>      <ns2:MOId>        <ns3:msisdn>50259177667</ns3:msisdn>      </ns2:MOId>      <ns2:MOAttributes>        <ns3:SetPrepaidMobile msisdn="50259177667">          <ns3:OperationID>RESETVLR</ns3:OperationID>          <ns3:msisdn>50259177667</ns3:msisdn>        </ns3:SetPrepaidMobile>      </ns2:MOAttributes>    </ns2:Set>  </S:Body></S:Envelope>
+
+[2025-09-18 11:05:52.675] [2] Envío exitoso - Duración: 0.01s
+
+----------------------------------------
+
+[2025-09-18 11:05:53.676] [3] XML generado:
+<?xml version="1.0" encoding="UTF-8"?><S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/">  <S:Header>    <wsse:Security xmlns:wsse="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd">      <wsse:UsernameToken>        <wsse:Username>EmaCmdGT</wsse:Username>        <wsse:Password>EmaCmdGT@1</wsse:Password>      </wsse:UsernameToken>    </wsse:Security>    <Context xmlns="http://schemas.ericsson.com/cai3g1.2/">50259177674</Context>  </S:Header>  <S:Body>    <ns2:Set xmlns:ns2="http://schemas.ericsson.com/cai3g1.2/" xmlns:ns3="http://schemas.ericsson.com/ma/CA/AMXCAPreDualCoreXT/" xmlns:ns4="http://schemas.ericsson.com/async/" xmlns:ns5="http://www.w3.org/2005/08/addressing">      <ns2:MOType>PrepaidMobile@http://schemas.ericsson.com/ma/CA/AMXCAPreDualCoreXT/</ns2:MOType>      <ns2:MOId>        <ns3:msisdn>50259177674</ns3:msisdn>      </ns2:MOId>      <ns2:MOAttributes>        <ns3:SetPrepaidMobile msisdn="50259177674">          <ns3:OperationID>RESETVLR</ns3:OperationID>          <ns3:msisdn>50259177674</ns3:msisdn>        </ns3:SetPrepaidMobile>      </ns2:MOAttributes>    </ns2:Set>  </S:Body></S:Envelope>
+
+[2025-09-18 11:05:53.698] [3] Envío exitoso - Duración: 0.02s
+
+----------------------------------------
+
+[2025-09-18 11:05:57.707] [4] XML generado:
+<?xml version="1.0" encoding="UTF-8"?><S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/">  <S:Header>    <wsse:Security xmlns:wsse="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd">      <wsse:UsernameToken>        <wsse:Username>EmaCmdGT</wsse:Username>        <wsse:Password>EmaCmdGT@1</wsse:Password>      </wsse:UsernameToken>    </wsse:Security>    <Context xmlns="http://schemas.ericsson.com/cai3g1.2/">50259177685</Context>  </S:Header>  <S:Body>    <ns2:Set xmlns:ns2="http://schemas.ericsson.com/cai3g1.2/" xmlns:ns3="http://schemas.ericsson.com/ma/CA/AMXCAPreDualCoreXT/" xmlns:ns4="http://schemas.ericsson.com/async/" xmlns:ns5="http://www.w3.org/2005/08/addressing">      <ns2:MOType>PrepaidMobile@http://schemas.ericsson.com/ma/CA/AMXCAPreDualCoreXT/</ns2:MOType>      <ns2:MOId>        <ns3:msisdn>50259177685</ns3:msisdn>      </ns2:MOId>      <ns2:MOAttributes>        <ns3:SetPrepaidMobile msisdn="50259177685">          <ns3:OperationID>RESETVLR</ns3:OperationID>          <ns3:msisdn>50259177685</ns3:msisdn>        </ns3:SetPrepaidMobile>      </ns2:MOAttributes>    </ns2:Set>  </S:Body></S:Envelope>
+
